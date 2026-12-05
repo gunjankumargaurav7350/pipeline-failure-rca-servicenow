@@ -3,6 +3,7 @@ reports/
 out/
 dist/
 *.log
+!tests/*.log
 .env
 .DS_Store
 Thumbs.db
